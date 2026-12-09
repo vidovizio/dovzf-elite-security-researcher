@@ -9,7 +9,7 @@ files so it can be read directly, without uploading a ZIP anywhere.
 - `dovzf-professional-security/` — the master documentation set,
   including `FINAL_MASTER_AUDIT_REPORT.md` (the controlling audit).
 - `FINAL_PACKAGE_CONSISTENCY_AUDIT.md` — the pre-repair consistency audit (historical record).
-- `DOVZF_ELITE_SECURITY_RESEARCHER_FINAL_2026-12-10.zip.SUPERSEDED-NOTE.md` — note on the first final ZIP.
+- `DOVZF_ELITE_SECURITY_RESEARCHER_COMPLETE.zip.ARCHIVE-NOTE.md` — note on the pre-functional-test archive (historical; not the current package).
 - `zips/` — the packaged ZIPs, for the record:
   - `..._V3.zip` — **current** package (hardened cvss_helper.py, master audit report included).
   - `..._V2.zip` — previous build (helper without the non-finite score check; superseded by V3, see the audit report §3.4).
