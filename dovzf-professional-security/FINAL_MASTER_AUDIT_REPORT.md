@@ -180,9 +180,9 @@ package's established rule (never overwrite; supersede openly):
   §3.2 fix and was superseded by V3 the same day, before delivery
   as the current package.)
 - **Previous ZIP:** left byte-identical; a sidecar note
-  (`DOVZF_ELITE_SECURITY_RESEARCHER_FINAL_2026-12-10.zip.SUPERSEDED-NOTE.md`)
-  records that its helper copy is pre-fix and that the rebuilt ZIP
-  supersedes it.
+  V2 is superseded by V3. The repository currently contains a root
+  archive note for the older `DOVZF_ELITE_SECURITY_RESEARCHER_COMPLETE.zip`;
+  that note is historical and is not a V2/V3 sidecar.
 
 ---
 
@@ -194,7 +194,9 @@ package's established rule (never overwrite; supersede openly):
   inspection (§2).
 - `cvss_helper.py` now strictly validates CVSS 4.0 Base vectors
   (§3), verified by a 12-case battery.
-- The rebuilt V2 ZIP and manifest match the workspace (§4).
+- The rebuilt V3 ZIP is the current archive (§4). Its manifest/hash
+  verification is recorded as a result of the original build; this
+  repository review did not independently recompute every entry hash.
 
 **Unchanged open items (not defects):**
 
