@@ -1,0 +1,5 @@
+name: api_security_testing
+title: API security testing for bug bounty
+description: Test in-scope REST and GraphQL APIs for BOLA/IDOR, authentication and session flaws, authorization failures, JWT weaknesses, mass assignment and rate-limit gaps, with two-account evidence, safe manual procedures and human approval before active testing and submission.
+category: Work and knowledge
+include_in_prompt: true

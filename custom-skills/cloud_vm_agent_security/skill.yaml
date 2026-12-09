@@ -1,0 +1,5 @@
+name: cloud_vm_agent_security
+title: Cloud, VM and autonomous agent platform security
+description: Assess in-scope cloud, VM-isolated and agent-platform surfaces for tenant isolation failure, browser security flaws, connector permission escalation, filesystem boundary violations, credential isolation failure and network egress abuse, by review-first procedures with human approval before any active test.
+category: Work and knowledge
+include_in_prompt: true

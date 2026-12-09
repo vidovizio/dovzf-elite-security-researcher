@@ -1,0 +1,5 @@
+name: bounty_program_discovery
+title: Bug bounty program discovery and fit assessment
+description: Discover and live-verify bug bounty programs before any testing by checking official sources, scope, payout eligibility, KYC and deposit gates, duplicate saturation and fit against verified workspace capabilities, reusing the gate verification and live-state skills instead of duplicating them.
+category: Work and knowledge
+include_in_prompt: true

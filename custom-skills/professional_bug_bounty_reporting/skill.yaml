@@ -1,0 +1,5 @@
+name: professional_bug_bounty_reporting
+title: Professional bug bounty reporting
+description: Turn a validated finding into a professional English bug bounty report with a technical title, executive summary, root-cause analysis, minimal reproducible proof of concept, evidence, impact, severity justification with CVSS, remediation, duplicate analysis and responsible disclosure, with submission always requiring explicit human approval.
+category: Work and knowledge
+include_in_prompt: true

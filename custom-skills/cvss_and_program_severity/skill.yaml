@@ -1,0 +1,5 @@
+name: cvss_and_program_severity
+title: CVSS 4.0 scoring and program severity mapping
+description: Score a validated finding with CVSS 4.0 base metrics, document attack complexity, privileges and user interaction honestly, then map the result to the target program's own severity bands without inflating demonstrated impact.
+category: Work and knowledge
+include_in_prompt: true

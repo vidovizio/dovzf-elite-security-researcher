@@ -1,0 +1,5 @@
+name: meta_muse_security_research
+title: Meta Muse AI security research methodology
+description: Structured, target-specific security research methodology for the Meta Muse AI bug bounty covering model boundaries, prompt injection resistance, browser-agent and connector authorization, approval enforcement, VM and credential isolation, filesystem and egress boundaries, memory and cross-user isolation, and multi-agent security, distinguishing documented architecture from hypotheses.
+category: Work and knowledge
+include_in_prompt: true

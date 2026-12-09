@@ -1,0 +1,5 @@
+name: llm_prompt_injection_testing
+title: LLM and prompt injection security testing
+description: Test in-scope LLM and autonomous-agent features for direct and indirect prompt injection, tool-authorization bypass, memory isolation failure, connector boundary violations and approval-enforcement gaps, using canary-based, human-approved, program-scoped procedures only.
+category: Work and knowledge
+include_in_prompt: true
